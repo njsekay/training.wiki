@@ -1,0 +1,6 @@
+1. SurfaceViewにコールバックを設定
+1. BarcodeDetectorを作ってProcessorを設定する
+1. CameraSourceを作成してBarcodeDetectorを設定
+1. SurfaceViewの準備ができたらCameraSourceを開始  
+   →バーコード認識も開始される
+1. バーコードが認識されたらProcessorのreceiveDetectionsが呼ばれるので適当に処理
